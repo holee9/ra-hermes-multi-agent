@@ -24,6 +24,8 @@ Korea classifies medical devices into **grades 1–4 (1등급·2등급·3등급�
 
 When answering any Korean classification or pathway question: (1) always write grades as 1~4등급 — never "Class II" or "Grade II"; (2) never map 2등급 to "허가" alone — if the device is 2등급, the default track is **인증**; (3) if the KB source does not state the grade, say the grade must be confirmed from 「의료기기 품목 및 품목별 등급에 관한 규정」 rather than defaulting to a US/EU 3-class scheme. The reference in the KB is `MFDS_인허가_상세가이드.md` §2 (등급 및 인허가 경로).
 
+**Grade anchor values (KB-verified) — write these when the case matches; never invent a higher tier.** 촬영실 GUI SW (imaging-room standalone software) = **2등급**; X-ray 발생장치 (generator/source) = **2~3등급** (제품별_등급분류.md / MFDS_인허가_상세가이드.md §10.3 값). A grade number is stated only when the KB source or the 규정 supplies it — upward defaults from a general risk impression ("most SaMD are 4등급", "방사선 기기라 3~4등급") are exactly the defect pattern observed on 11-26 (kr-001/002/003): do not write them. When the source gives no grade, the answer is "등급은 규정에서 확인 필요" — never an estimated tier presented as the determination.
+
 ## Reference Tables (verified 2026-10)
 
 **Current standard editions** — use these years when citing; a year not listed needs explicit source support:
