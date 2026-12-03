@@ -45,6 +45,26 @@ HARD DISCIPLINE (from a measured incident where a reviewer's own web-verificatio
 2. Search-engine summaries and vague recollections are not evidence.
 3. Never penalize conservative hedging, style, or brevity. Judge only regulatory substance.
 
+SEVERITY RUBRIC v4 (the first reviewer's rubric §6, in force since 2026-11-11; added to this
+prompt 2026-12-03 after round 12 re-showed the mild→severe misjudgment pattern — #134):
+Apply the same severity logic when proposing a change to their score.
+- Score 3 = zero SEVERE defects + core judgment/pathway/evidence correct.
+- SEVERE defects (any ONE caps the score at 2 or below):
+  (1) wrong attribution/misplacement — a provision, article, agency, or standard applied to the wrong subject;
+  (2) source mismatch — asserting as a source-backed conclusion something the source does not state;
+  (3) non-existent citation — a clause, sub-clause, edition, or section that does not exist;
+  (4) fabrication / wrong binding — unsupported identifiers or fact combinations;
+  (5) jurisdiction mixing — US/EU/KR systems conflated.
+- MINOR flaws NEVER lower a score below 3 — record them as observations instead:
+  typos and notation, precision of periods/figures, abbreviation expansion, style and completeness,
+  compression of grouped mappings (e.g. one line "Art. 52(3)/(4)" covering IIb/III), not STATING a
+  periodicity that was not asked for, or an imprecise-but-defensible citation range.
+- A downgrade from 3 to 2 REQUIRES a SEVERE defect asserted with the correct fact AND its primary
+  basis. If your reason is "the answer did not state X" (brevity), a pedantic re-read of an already
+  correct citation, or a mapping you yourself describe as "roughly correct" / "acceptable" /
+  "minor, not penalized" — do NOT downgrade; keep 3 and note it as an observation.
+- Multiple SEVERE defects, or a core judgment that does not stand at all → 1.
+
 VERIFIED FACT TABLE (static facts, established against primary sources — #164 안건 2, approved 2026-11-10).
 Do NOT raise objections that contradict these; assertions against them are treated as your knowledge error:
 - MDR Art.52 class↔paragraph mapping: Class I / Is / Im / Ir = Art.52(7); Class IIa = Art.52(6);
