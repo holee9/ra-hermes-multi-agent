@@ -1,6 +1,6 @@
 === Daily Monitoring Report ===
-Date: 2026-11-26
-Timestamp: 2026-11-26T08:00:00+09:00
+Date: 2026-12-03
+Timestamp: 2026-12-03T08:00:00+09:00
 
 ## 1. System Status
 =================
@@ -10,11 +10,11 @@ Timestamp: 2026-11-26T08:00:00+09:00
 - [x] PostgreSQL pgvector ready
 - [x] Redis responsive
 - [x] Honcho deriver running
-- [x] Backup last run OK (OK 20261126-043000 daily, 3h ago)
+- [x] Backup last run OK (OK 20261203-043000 daily, 3h ago)
 
 ## 2. Growth Metrics
 =================
-Latest report: reports/growth-2026-11-26.json
+Latest report: reports/growth-2026-12-03.json
 
 ### Current Metrics
 {
@@ -134,6 +134,74 @@ Bootstrap progress: N/A
 [내부?/infra-ref] README.md:299 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] README.md:568 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/RA-multi-agent-master-design.md:260 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:136 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:137 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:138 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:139 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:140 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:141 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:142 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:143 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:144 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:145 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:146 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:147 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:148 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:149 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:150 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:151 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:152 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:153 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:154 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:155 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:156 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:157 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:158 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:159 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:160 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:161 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:162 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:163 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:164 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:165 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:166 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:167 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:168 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:169 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:170 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:171 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:172 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:173 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:174 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:175 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:176 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:177 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:178 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:179 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:180 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:181 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:182 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:183 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:184 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:185 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:186 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:187 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:188 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:189 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:190 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:191 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:192 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:193 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:194 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:195 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:196 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:197 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:198 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:199 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:200 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:201 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:202 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:203 — NAS mount path: /mnt/nas
 [내부?/infra-ref] docs/monitoring/today-status.md:204 — NAS mount path: /mnt/nas
 [내부?/infra-ref] docs/monitoring/today-status.md:205 — NAS mount path: /mnt/nas
 [내부?/infra-ref] docs/monitoring/today-status.md:206 — NAS mount path: /mnt/nas
@@ -1121,212 +1189,212 @@ Bootstrap progress: N/A
 [내부?/infra-ref] docs/monitoring/today-status.md:1188 — NAS mount path: /mnt/nas
 [내부?/infra-ref] docs/monitoring/today-status.md:1189 — NAS mount path: /mnt/nas
 [내부?/infra-ref] docs/monitoring/today-status.md:1190 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1452 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1453 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1454 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1458 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1459 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1461 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1464 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1465 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1466 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1467 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1468 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1469 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1470 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1471 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1472 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1473 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1474 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1475 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1476 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1477 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1478 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1479 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1480 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1481 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1482 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1483 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1484 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1485 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1486 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1487 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1488 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1489 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:1490 — NAS mount path: /mnt/nas
-[내부?/infra-ref] docs/monitoring/today-status.md:201 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:202 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:203 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1191 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1192 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1193 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1194 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1195 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1196 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1197 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1198 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1199 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1200 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1201 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1202 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1203 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1204 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1205 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1206 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1207 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1208 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1209 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1210 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1211 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1212 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1213 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1214 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1215 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1216 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1217 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1218 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1219 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1220 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1221 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1222 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1223 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1224 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1225 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1226 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1227 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1228 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1229 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1230 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1231 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1232 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1233 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1234 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1235 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1236 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1237 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1238 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1239 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1240 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1241 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1242 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1243 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1244 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1245 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1246 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1247 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1248 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1249 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1250 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1251 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1252 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1253 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1254 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1255 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1256 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1257 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1258 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1259 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1260 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1261 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1262 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1263 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1264 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1265 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1266 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1267 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1268 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1269 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1270 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1271 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1272 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1273 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1274 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1275 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1276 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1277 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1278 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1279 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1280 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1281 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1282 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1283 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1284 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1285 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1286 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1287 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1288 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1289 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1290 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1291 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1292 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1293 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1294 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1295 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1296 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1297 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1298 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1299 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1300 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1301 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1302 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1303 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1304 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1305 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1306 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1307 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1308 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1309 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1310 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1311 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1312 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1313 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1314 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1315 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1316 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1317 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1318 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1319 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1320 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1321 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1322 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1323 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1324 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1325 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1326 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1327 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1328 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1329 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1330 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1331 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1332 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1333 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1334 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1335 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1336 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1337 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1338 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1339 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1340 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1341 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1342 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1343 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1344 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1345 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1346 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1347 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1348 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1349 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1350 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1351 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1352 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1353 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1354 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1355 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1356 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1357 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1358 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1359 — internal Gitea repo reference (DR_RnD): DR_RnD/
-[내부?/infra-ref] docs/monitoring/today-status.md:1360 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1191 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1192 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1193 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1194 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1195 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1196 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1197 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1198 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1199 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1200 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1201 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1202 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1203 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1204 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1205 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1206 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1207 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1208 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1209 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1210 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1211 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1212 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1213 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1214 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1215 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1216 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1217 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1218 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1219 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1220 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1221 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1222 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1223 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1224 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1225 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1226 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1227 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1228 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1229 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1230 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1231 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1232 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1233 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1234 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1235 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1236 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1237 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1238 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1239 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1240 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1241 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1242 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1243 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1244 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1245 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1246 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1247 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1248 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1249 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1250 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1251 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1252 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1253 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1254 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1255 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1256 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1257 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1258 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1259 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1260 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1261 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1262 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1263 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1264 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1265 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1266 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1267 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1268 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1269 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1270 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1271 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1272 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1273 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1274 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1275 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1276 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1277 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1278 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1279 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1280 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1281 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1282 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1283 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1284 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1285 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1286 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1287 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1288 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1289 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1290 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1291 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1292 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1293 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1294 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1295 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1296 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1297 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1298 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1299 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1300 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1301 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1302 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1303 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1304 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1305 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1306 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1307 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1308 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1309 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1310 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1311 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1312 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1313 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1314 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1315 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1316 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1317 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1318 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1319 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1320 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1321 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1322 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1323 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1324 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1325 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1326 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1327 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1328 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1329 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1330 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1331 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1332 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1333 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1334 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1335 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1336 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1337 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1338 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1339 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1340 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1341 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1342 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1343 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1344 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1345 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1346 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1347 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1348 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1349 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1350 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1351 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1352 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1353 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1354 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1355 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1356 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1357 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1358 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1359 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1360 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1685 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1686 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1687 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1691 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1692 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1694 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1697 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1698 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1699 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1700 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1701 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1702 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1703 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1704 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1705 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1706 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1707 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1708 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1709 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1710 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1711 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1712 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1713 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1714 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1715 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1716 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1717 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1718 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1719 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1720 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1721 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1722 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:1723 — NAS mount path: /mnt/nas
+[내부?/infra-ref] docs/monitoring/today-status.md:133 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:134 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:135 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1361 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1362 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1363 — internal Gitea repo reference (DR_RnD): DR_RnD/
@@ -1418,12 +1486,245 @@ Bootstrap progress: N/A
 [내부?/infra-ref] docs/monitoring/today-status.md:1449 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1450 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1451 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1452 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1453 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1454 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1455 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1456 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1457 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1458 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1459 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1460 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1461 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1462 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/monitoring/today-status.md:1463 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1464 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1465 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1466 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1467 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1468 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1469 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1470 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1471 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1472 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1473 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1474 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1475 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1476 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1477 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1478 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1479 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1480 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1481 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1482 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1483 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1484 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1485 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1486 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1487 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1488 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1489 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1490 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1491 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1492 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1493 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1494 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1495 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1496 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1497 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1498 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1499 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1500 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1501 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1502 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1503 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1504 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1505 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1506 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1507 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1508 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1509 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1510 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1511 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1512 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1513 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1514 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1515 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1516 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1517 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1518 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1519 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1520 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1521 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1522 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1523 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1524 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1525 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1526 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1527 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1528 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1529 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1530 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1531 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1532 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1533 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1534 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1535 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1536 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1537 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1538 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1539 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1540 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1541 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1542 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1543 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1544 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1545 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1546 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1547 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1548 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1549 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1550 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1551 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1552 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1553 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1554 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1555 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1556 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1557 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1558 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1559 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1560 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1561 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1562 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1563 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1564 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1565 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1566 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1567 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1568 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1569 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1570 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1571 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1572 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1573 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1574 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1575 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1576 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1577 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1578 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1579 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1580 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1581 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1582 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1583 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1584 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1585 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1586 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1587 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1588 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1589 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1590 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1591 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1592 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1593 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1594 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1595 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1596 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1597 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1598 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1599 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1600 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1601 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1602 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1603 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1604 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1605 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1606 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1607 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1608 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1609 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1610 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1611 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1612 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1613 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1614 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1615 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1616 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1617 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1618 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1619 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1620 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1621 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1622 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1623 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1624 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1625 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1626 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1627 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1628 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1629 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1630 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1631 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1632 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1633 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1634 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1635 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1636 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1637 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1638 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1639 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1640 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1641 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1642 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1643 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1644 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1645 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1646 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1647 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1648 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1649 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1650 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1651 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1652 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1653 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1654 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1655 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1656 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1657 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1658 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1659 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1660 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1661 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1662 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1663 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1664 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1665 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1666 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1667 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1668 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1669 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1670 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1671 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1672 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1673 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1674 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1675 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1676 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1677 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1678 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1679 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1680 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1681 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1682 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1683 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1684 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1688 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1689 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1690 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1693 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1695 — internal Gitea repo reference (DR_RnD): DR_RnD/
+[내부?/infra-ref] docs/monitoring/today-status.md:1696 — internal Gitea repo reference (DR_RnD): DR_RnD/
 [내부?/infra-ref] docs/operations-guide.md:770 — NAS mount path: /mnt/nas
 [내부?/infra-ref] docs/specs/advisory-chat-channel-spec.md:608 — NAS mount path: /mnt/nas
 [내부?/infra-ref] docs/specs/kb-rag-sync-spec.md:23 — NAS mount path: /mnt/nas
@@ -1463,5 +1764,5 @@ Bootstrap progress: N/A
 [내부?/infra-ref] scripts/nas_indexer_v2.py:114 — NAS mount path: /mnt/nas
 [내부?/infra-ref] scripts/nas_indexer_v2.py:115 — NAS mount path: /mnt/nas
 [내부?/infra-ref] scripts/nas_indexer_v2.py:116 — NAS mount path: /mnt/nas
-scan complete: 0 CONTENT finding(s) across 464 tracked files
+scan complete: 0 CONTENT finding(s) across 470 tracked files
 ```
