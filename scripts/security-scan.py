@@ -33,6 +33,11 @@ def main() -> int:
         ["git", "ls-files"], capture_output=True, text=True, check=True
     ).stdout.splitlines()
     findings = 0
+    # Aggregate per (path, label, severity) with count + first line. One print per
+    # group keeps the output bounded: daily-monitoring.sh embeds this output in
+    # docs/monitoring/today-status.md, and a per-match print made the next day's
+    # scan re-match the embedded copy — the file grew daily by self-echo (#134 session fix, 2026-12-07).
+    hits: dict[tuple[str, str, str], list[int]] = {}
     for path in files:
         if path in EXCLUDES or not path.endswith((".md", ".json", ".txt", ".py", ".yml", ".yaml", ".ts", ".js")):
             continue
@@ -41,15 +46,21 @@ def main() -> int:
         except OSError:
             continue
         for pat, label in PATTERNS:
-            for m in pat.finditer(text):
-                line = text.count("\n", 0, m.start()) + 1
-                # code/spec references to infra paths are pointers, not internal data
-                infra_label = label in ("NAS mount path", "internal Gitea repo reference (DR_RnD)")
-                severity = "infra-ref" if (infra_label or path.endswith(".py")
-                                           or "/specs/" in path or path in ("README.md",)) else "CONTENT"
-                if severity == "CONTENT":
-                    findings += 1
-                print(f"[내부?/{severity}] {path}:{line} — {label}: {m.group(0)[:60]}")
+            matches = list(pat.finditer(text))
+            if not matches:
+                continue
+            # code/spec references to infra paths are pointers, not internal data
+            infra_label = label in ("NAS mount path", "internal Gitea repo reference (DR_RnD)")
+            severity = "infra-ref" if (infra_label or path.endswith(".py")
+                                       or "/specs/" in path or path in ("README.md",)) else "CONTENT"
+            if severity == "CONTENT":
+                findings += len(matches)
+            first_line = text.count("\n", 0, matches[0].start()) + 1
+            agg = hits.setdefault((path, label, severity), [0, first_line])
+            agg[0] += len(matches)
+    for (path, label, severity), (n, first_line) in sorted(hits.items()):
+        count_note = f" (first at :{first_line})" if n > 1 else ""
+        print(f"[내부?/{severity}] {path} — {label} ×{n}{count_note}")
     print(f"scan complete: {findings} CONTENT finding(s) across {len(files)} tracked files")
     return 1 if findings else 0
 
