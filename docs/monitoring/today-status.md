@@ -1,6 +1,6 @@
 === Daily Monitoring Report ===
-Date: 2026-12-07
-Timestamp: 2026-12-07T10:10:06+09:00
+Date: 2026-12-09
+Timestamp: 2026-12-09T08:00:00+09:00
 
 ## 1. System Status
 =================
@@ -10,11 +10,11 @@ Timestamp: 2026-12-07T10:10:06+09:00
 - [x] PostgreSQL pgvector ready
 - [x] Redis responsive
 - [x] Honcho deriver running
-- [x] Backup last run OK (OK 20261207-043000 daily, 5h ago)
+- [x] Backup last run OK (OK 20261209-043000 daily, 3h ago)
 
 ## 2. Growth Metrics
 =================
-Latest report: reports/growth-2026-12-07.json
+Latest report: reports/growth-2026-12-09.json
 
 ### Current Metrics
 {
@@ -132,8 +132,6 @@ Bootstrap progress: N/A
 ```
 [내부?/infra-ref] README.md — internal Gitea repo reference (DR_RnD) ×3 (first at :237)
 [내부?/infra-ref] docs/RA-multi-agent-master-design.md — NAS mount path ×1
-[내부?/infra-ref] docs/monitoring/today-status.md — NAS mount path ×1428 (first at :136)
-[내부?/infra-ref] docs/monitoring/today-status.md — internal Gitea repo reference (DR_RnD) ×378 (first at :133)
 [내부?/infra-ref] docs/operations-guide.md — NAS mount path ×1
 [내부?/infra-ref] docs/specs/advisory-chat-channel-spec.md — NAS mount path ×1
 [내부?/infra-ref] docs/specs/kb-rag-sync-spec.md — NAS mount path ×1
@@ -146,5 +144,5 @@ Bootstrap progress: N/A
 [내부?/infra-ref] scripts/knowledge_fetch.py — internal Gitea repo reference (DR_RnD) ×2 (first at :24)
 [내부?/infra-ref] scripts/meta_extractor.py — NAS mount path ×3 (first at :348)
 [내부?/infra-ref] scripts/nas_indexer_v2.py — NAS mount path ×24 (first at :92)
-scan complete: 0 CONTENT finding(s) across 470 tracked files
+scan complete: 0 CONTENT finding(s) across 473 tracked files
 ```

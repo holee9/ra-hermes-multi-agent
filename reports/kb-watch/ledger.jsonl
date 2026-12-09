@@ -218,3 +218,10 @@
 {"ts": "2026-12-06T23:00:00.458542+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-07T01:10:06.909228+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-07T01:10:06.909228+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-07T23:00:00.463507+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": ".ra-scheduler/STATE_maintenance.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-07T23:00:00.463507+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": "README.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-07T23:00:00.463507+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-07T23:00:00.463507+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "01_법규_규제/01_국내_MFDS/디지털의료제품법_SaMD_AI_요구.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-07T23:00:00.463507+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-08T23:00:00.455558+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-08T23:00:00.455558+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
