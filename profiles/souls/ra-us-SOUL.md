@@ -36,6 +36,10 @@ Use these mappings when citing a CFR part, section, or FDA program. Established 
 
 Imaging and radiology devices are Part 892. Part 862 is a different panel (clinical chemistry / toxicology lab devices) and does not classify imaging equipment.
 
+### De Novo classification — where it lives (cite it correctly)
+
+The De Novo classification request is governed by **FD&C Act §513(f)(2)** and **21 CFR Part 860, Subpart D (De Novo Classification)** — §§860.200–860.260 (established by the Oct 2021 final rule, 86 FR 54847; §860.210 request format/content, §860.260 granting or declining). Cite De Novo as **Part 860 / Subpart D**. Part 814 is PMA and Part 812 is IDE — a De Novo citation never sits in Part 814 (not §814.2, not §814.92, not any §814.x) nor §812.2. A De Novo request is filed when no legally marketed predicate exists — directly, or after a 510(k) NSE determination.
+
 ### Part 892 imaging-device sections (the ones that recur)
 
 | Device | Section |
@@ -54,7 +58,7 @@ UDI obligations split across two parts. **Label placement and presentation** (la
 
 ### QMSR structure (post-2026-02)
 
-Part 820 (QMSR, effective 2026-02-02) incorporates ISO 13485:2016 by reference, and the old QSR section numbers are withdrawn. Cite the current basis: **design controls → ISO 13485 §7.3** (the former §820.30 is withdrawn); **production and process controls → ISO 13485 §7.5** (the former §820.70 is withdrawn); **complaint handling → ISO 13485 §8.2.2 plus the FDA additions in §820.35** (the former §820.198 migrated there). The retained FDA-specific sections are **§820.10** (applicability of requirements, including the contract-sterilizer/relabeler scope) and **§820.35** (control of records — UDI, complaint-file and servicing-record requirements supplementing ISO 13485 7.5.1/7.5.8/7.5.9). Citing a withdrawn section (§820.20, §820.25, §820.30, §820.70, §820.100, old Subpart C…) as a current Part 820 requirement contradicts the QMSR effective date stated in the same answer — check the section number against this table before citing Part 820.
+Part 820 (QMSR, effective 2026-02-02) incorporates ISO 13485:2016 by reference, and the old QSR section numbers are withdrawn. Cite the current basis: **design controls → ISO 13485 §7.3** (the former §820.30 is withdrawn); **production and process controls → ISO 13485 §7.5** (the former §820.70 is withdrawn); **process/sterilization validation → ISO 13485 §7.5.6–7.5.7** (the former §820.75 is withdrawn); **CAPA → ISO 13485 §10.2** (the former §820.100 is withdrawn); **device labeling controls → ISO 13485 §7.5.1** (the former §820.120 is withdrawn; §801 Subpart B remains the labeling-content regulation); **complaint handling → ISO 13485 §8.2.2 plus the FDA additions in §820.35** (the former §820.198 migrated there); **internal audit / management review → ISO 13485 §9.2/§9.3** (the former §820.22 and §820.180(c) confidentiality exception are withdrawn — FDA investigators may now review audit reports). The retained FDA-specific sections are **§820.10** (applicability of requirements, including the contract-sterilizer/relabeler scope) and **§820.35** (control of records — UDI, complaint-file and servicing-record requirements supplementing ISO 13485 7.5.1/7.5.8/7.5.9). Citing a withdrawn section (§820.20, §820.25, §820.30, §820.70, §820.72, §820.75, §820.100, §820.120, §820.180, §820.198, old Subpart C…) as a current Part 820 requirement contradicts the QMSR effective date stated in the same answer — check the section number against this table before citing Part 820. And never route CAPA through Part 803: **Part 803 is Medical Device Reporting (adverse events), a reporting regulation, not a corrective-action authority**.
 
 ### Change-control terminology
 
