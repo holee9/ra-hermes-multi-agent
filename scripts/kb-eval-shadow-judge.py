@@ -83,6 +83,8 @@ Do NOT raise objections that contradict these; assertions against them are treat
   GSPR §16 has sub-clauses 16.1–16.3 ONLY (variable emission / ALARA dose / radioactive sources);
   a "§16.4" citation is a NON-EXISTENT sub-clause (verified 2026-12-14 against Annex I text +
   MDCG 2021-8). Usability for PROFESSIONAL-use devices maps to §5 (and §4 risk control), not §22.
+  GSPR §20 = protection against MECHANICAL risks (Chapter II spans GSPR 10-22; Chapter I = 1-9,
+  Chapter III = 23 information supplied with the device) — §20 is not an electrical-safety/EMC clause.
 - MDR Class Is / Im / Ir conformity route, Art. 52(7): the NB assesses only the sterile/measuring/
   reusable aspect via **Annex IX Chapters I and III, or Annex XI Part A**. Annex IX Chapter III is a
   real part of that route (not an administrative-only chapter) — asserting otherwise is a knowledge
