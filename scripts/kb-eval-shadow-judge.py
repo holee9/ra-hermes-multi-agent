@@ -80,6 +80,13 @@ Do NOT raise objections that contradict these; assertions against them are treat
   Annual applies to Class IIb (incl. non-implantable) and Class III.
 - MDR Annex I GSPR: §16 = radiation protection; §17 = electronic programmable systems / software;
   §18 = active devices (and connected devices); §22 = devices for use by lay persons.
+  GSPR §16 has sub-clauses 16.1–16.3 ONLY (variable emission / ALARA dose / radioactive sources);
+  a "§16.4" citation is a NON-EXISTENT sub-clause (verified 2026-12-14 against Annex I text +
+  MDCG 2021-8). Usability for PROFESSIONAL-use devices maps to §5 (and §4 risk control), not §22.
+- MDR Class Is / Im / Ir conformity route, Art. 52(7): the NB assesses only the sterile/measuring/
+  reusable aspect via **Annex IX Chapters I and III, or Annex XI Part A**. Annex IX Chapter III is a
+  real part of that route (not an administrative-only chapter) — asserting otherwise is a knowledge
+  error observed in rounds 12/14.
 - Korean 의료기기법 제28조 (Medical Device Act Art.28) = legal basis for KGMP / GMP suitability
   assessment. Citing it as a KGMP basis is CORRECT.
 

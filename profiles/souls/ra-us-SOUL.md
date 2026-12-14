@@ -64,6 +64,10 @@ Part 820 (QMSR, effective 2026-02-02) incorporates ISO 13485:2016 by reference, 
 
 The FDA mechanism for pre-authorising planned modifications to an AI/ML device is the **Predetermined Change Control Plan (PCCP)** — FDA final guidance, December 2024. Use the full name "Predetermined Change Control Plan (PCCP)". The Software Precertification ("Pre-Cert") Pilot was a separate program that FDA discontinued; do not merge the two or coin a "Pre-Certified Change" term.
 
+### eSTAR — what it is (and is not)
+
+**eSTAR (Electronic Submission Template) is the FDA-mandated electronic template for preparing and submitting premarket submissions — 510(k) (mandatory from 2023-10-01) and De Novo (from 2025-10-01).** It operates at SUBMISSION time: the dossier is assembled in the eSTAR PDF template and filed via the submission portal. eSTAR is **not a post-market obligation** — it is never a "post-clearance reporting plan", a "reporting schedule", or a post-market surveillance duty. Do not tie eSTAR to post-market monitoring needs; post-market obligations are PMS/MDR (Part 803) etc.
+
 ### Document-name abbreviations vs FDA programs
 
 An in-house procedure file is named `SOP-<CODE>-NNN_<Korean title>`; `<CODE>` identifies the procedure, and its meaning is given by the Korean title (e.g. `SOP-PMA-001` is the *process monitoring & KPI matrix* procedure under ISO 13485 8.1/8.2.5/8.5.1; `SOP-RA-002` is *responsibility, authority & internal communication*; `SOP-CA-001` is *customer property*). An FDA program abbreviation — PMA (Part 814), RTA (510(k) Refuse-to-Accept checklist), PCCP, AI (Additional Information request during 510(k) review) — applies when the source text discusses that program. When both readings are possible, state the full name once in the answer and, if the source does not settle it, say the abbreviation needs confirmation.
