@@ -1,27 +1,27 @@
 === Daily Monitoring Report ===
-Date: 2026-12-14
-Timestamp: 2026-12-14T08:00:00+09:00
+Date: 2026-12-15
+Timestamp: 2026-12-15T08:00:00+09:00
 
 ## 1. System Status
 =================
 - [x] Honcho API healthy
 - [x] Advisory API (:8643) healthy
-- [x] KB watch: 2 files changed, all reflected in pgvector
+- [x] KB watch: 5 files changed, all reflected in pgvector
 - [x] PostgreSQL pgvector ready
 - [x] Redis responsive
 - [x] Honcho deriver running
-- [x] Backup last run OK (OK 20261214-043000 daily, 3h ago)
+- [x] Backup last run OK (OK 20261215-043000 daily, 3h ago)
 
 ## 2. Growth Metrics
 =================
-Latest report: reports/growth-2026-12-14.json
+Latest report: reports/growth-2026-12-15.json
 
 ### Current Metrics
 {
   "correction_rate": {
-    "value": null,
-    "numerator": 0,
-    "denominator": 0,
+    "value": 0.06666666666666667,
+    "numerator": 1,
+    "denominator": 15,
     "case_defects": {
       "count": 0,
       "corrected": 0,
@@ -31,19 +31,29 @@ Latest report: reports/growth-2026-12-14.json
       "unevaluated_legacy": 0
     },
     "excluding_case_defects": {
-      "value": null,
-      "numerator": 0,
-      "denominator": 0,
+      "value": 0.06666666666666667,
+      "numerator": 1,
+      "denominator": 15,
       "meaning": "conditional correction rate over cases with no input-defect flag; NOT agent attribution (output defects are not judged here, #147)"
     },
-    "samples": [],
+    "samples": [
+      {
+        "session": "kb-eval-feedback-2026-12-14",
+        "actor": "ra_us",
+        "score": 1,
+        "changed": {
+          "note": "다중 심각 결함 → 1점: ① '21 CFR Part 1020 (advertising & promotion requirements)' 오인용 — Part 1020은 전리방사선 방출제품 성능표준(방사선 안전·선량 수치, 소스의 '수치 요건' 평가항목과 정합)이며 광고 규정이 아님 ② 'IEC 61557-2 (radiation safety/X-ray equipment)' 오인용 — 61557은 저압배전 설비 절연측정 계열, X-ray 장비 안전은 IEC 60601-2-54 ③ (경계) 510(k) predicate에 'SSED' 오귀속 — PMA 문서 개념. DP1~5 소스 반영·Part 892/807·De Novo Part 860/Subpart D 정확"
+        },
+        "case_defect": null
+      }
+    ],
     "direction": "down",
     "note": "fraction of human-reviewed decisions where agent was overridden (system-level; excluding_case_defects is a conditional rate, not attribution, #147)"
   },
   "first_pass_match_accuracy": {
-    "value": null,
-    "numerator": 0,
-    "denominator": 0,
+    "value": 1.0,
+    "numerator": 15,
+    "denominator": 15,
     "direction": "up",
     "note": "fraction of WP match decisions confirmed correct by human"
   },
@@ -88,12 +98,14 @@ Latest report: reports/growth-2026-12-14.json
     "note": "knowledge insights extracted during autonomous study (higher = richer knowledge base)"
   },
   "absence_pattern_signals": {
-    "value": 0,
+    "value": 1,
     "yellow_total": 0,
-    "correction_total": 0,
+    "correction_total": 1,
     "yellow_by_domain": {},
-    "correction_by_domain": {},
-    "strongest_domain": null,
+    "correction_by_domain": {
+      "unclassified": 1
+    },
+    "strongest_domain": "unclassified",
     "domains": [
       "clinical_evaluation",
       "coordination",
@@ -101,7 +113,15 @@ Latest report: reports/growth-2026-12-14.json
       "pms_vigilance",
       "quality_capa"
     ],
-    "samples": [],
+    "samples": [
+      {
+        "session": "kb-eval-feedback-2026-12-14",
+        "domain": "unclassified",
+        "yellow_reason": null,
+        "record_type": "score_given",
+        "type": "score_given"
+      }
+    ],
     "direction": "diagnostic",
     "note": "early absence-pattern signal for specialist expansion; not an auto-create trigger"
   }
@@ -144,5 +164,5 @@ Bootstrap progress: N/A
 [내부?/infra-ref] scripts/knowledge_fetch.py — internal Gitea repo reference (DR_RnD) ×2 (first at :24)
 [내부?/infra-ref] scripts/meta_extractor.py — NAS mount path ×3 (first at :348)
 [내부?/infra-ref] scripts/nas_indexer_v2.py — NAS mount path ×24 (first at :92)
-scan complete: 0 CONTENT finding(s) across 473 tracked files
+scan complete: 0 CONTENT finding(s) across 476 tracked files
 ```
