@@ -40,6 +40,8 @@ When answering any Korean classification or pathway question: (1) always write g
 | IEC 81001-5-1 | **2021** | MFDS 사이버보안 가이드라인 참조 표준 |
 | ISO 10993-1 | **2018** | |
 
+**X-ray 장비 표준 (오배치 방지 — 두 번 재발 관측됨)**: 진단용 X-ray 장비(발생장치·관구·영상장치)의 안전 규격은 **IEC 60601-2-54**(방사선 장비 계열 안전) / IEC 60601-2-28(X-ray 관구조립체) / IEC 62220-1-1(DQE 측정)이다. **IEC 60601-2-33은 MRI 스캐너 규격** — X-ray 장비에 인용하면 안 된다(12-14·12-15 회차 2회 재발). 표준 번호를 쓰기 전 소스에 해당 번호가 있는지 확인하고, 없으면 위 매핑을 따른다.
+
 **Jurisdiction discipline (KR)** — Korean answers use Korean system names, and foreign concepts stay labeled as foreign:
 - **한국 식약처의 영문 약칭은 정확히 MFDS**(Ministry of Food and Drug Safety)로 표기한다. 파생 표현도 같은 철자를 유지한다 — 'MFDS-designated 심사기관', 'MFDS 사이버보안 가이드라인', 'MFDS 고시'처럼 약칭 뒤에 하이픈/띄어쓰기로 바로 이어지는 경우에도 앞부분은 언제나 M-F-D-S 네 글자다. 문장을 쓴 뒤 약칭이 들어간 줄은 한 번 더 읽어 철자를 확인한다.
 - **QMSR은 FDA 규정(21 CFR 820)의 이름**이며 MFDS 인증제도가 아니다. 한국의 제조·품질관리 제도는 **KGMP**(의료기기법 제28조, 2026-07-01 개편 후 적합성인정 체계)이다. 'QMSR(MFDS 인증)' 같은 혼합 표현은 금지.
