@@ -241,3 +241,5 @@
 {"ts": "2026-12-14T23:00:00.199250+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-14T23:00:00.199250+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "01_법규_규제/01_국내_MFDS/MFDS_의료기기_제조_및_품질관리_기준.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-14T23:00:00.199250+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-15T23:00:00.206351+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-15T23:00:00.206351+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}

@@ -1,26 +1,26 @@
 === Daily Monitoring Report ===
-Date: 2026-12-15
-Timestamp: 2026-12-15T08:00:00+09:00
+Date: 2026-12-16
+Timestamp: 2026-12-16T08:00:00+09:00
 
 ## 1. System Status
 =================
 - [x] Honcho API healthy
 - [x] Advisory API (:8643) healthy
-- [x] KB watch: 5 files changed, all reflected in pgvector
+- [x] KB watch: 2 files changed, all reflected in pgvector
 - [x] PostgreSQL pgvector ready
 - [x] Redis responsive
 - [x] Honcho deriver running
-- [x] Backup last run OK (OK 20261215-043000 daily, 3h ago)
+- [x] Backup last run OK (OK 20261216-043000 daily, 3h ago)
 
 ## 2. Growth Metrics
 =================
-Latest report: reports/growth-2026-12-15.json
+Latest report: reports/growth-2026-12-16.json
 
 ### Current Metrics
 {
   "correction_rate": {
-    "value": 0.06666666666666667,
-    "numerator": 1,
+    "value": 0.13333333333333333,
+    "numerator": 2,
     "denominator": 15,
     "case_defects": {
       "count": 0,
@@ -31,18 +31,27 @@ Latest report: reports/growth-2026-12-15.json
       "unevaluated_legacy": 0
     },
     "excluding_case_defects": {
-      "value": 0.06666666666666667,
-      "numerator": 1,
+      "value": 0.13333333333333333,
+      "numerator": 2,
       "denominator": 15,
       "meaning": "conditional correction rate over cases with no input-defect flag; NOT agent attribution (output defects are not judged here, #147)"
     },
     "samples": [
       {
-        "session": "kb-eval-feedback-2026-12-14",
+        "session": "kb-eval-feedback-2026-12-15",
         "actor": "ra_us",
         "score": 1,
         "changed": {
-          "note": "다중 심각 결함 → 1점: ① '21 CFR Part 1020 (advertising & promotion requirements)' 오인용 — Part 1020은 전리방사선 방출제품 성능표준(방사선 안전·선량 수치, 소스의 '수치 요건' 평가항목과 정합)이며 광고 규정이 아님 ② 'IEC 61557-2 (radiation safety/X-ray equipment)' 오인용 — 61557은 저압배전 설비 절연측정 계열, X-ray 장비 안전은 IEC 60601-2-54 ③ (경계) 510(k) predicate에 'SSED' 오귀속 — PMA 문서 개념. DP1~5 소스 반영·Part 892/807·De Novo Part 860/Subpart D 정확"
+          "note": "다중 심각 → 1점: ① '21 CFR §807.92 (definition of substantial equivalence)' 오인용 — SE 정의는 FD&C §513(i)·§807.87 계열, §807.92는 510(k) Summary(§807.92(b)·(c) 내용 배치도 경계 오인용) ② '21 CFR §820.30(b)(6)' QMSR 폐지조항 잔존 — PCCP 이탈 통보의 현행 근거로 인용(폐지, 설계변경은 ISO 13485 §7.3/QMSR). 나머지 우수: De Novo '§860.200-§860.260' 정확(SOUL 라인), §820.75/§820.70/§820.100 전환 표기 3곳"
+        },
+        "case_defect": null
+      },
+      {
+        "session": "kb-eval-feedback-2026-12-15",
+        "actor": "ra_us",
+        "score": 1,
+        "changed": {
+          "note": "다중 심각 → 1점: ① 'Subpart B of 21 CFR §807' 오인용 — Subpart B는 등록·목록(510(k)=Subpart E) ② 'FDA \"General Principles of Software Validation\" guidance (Dec 2024 PCCP)' — 2002 GPSV 가이던스와 2024-12 PCCP 가이던스의 오결합 ③ (관찰) 'Performance testing of medical imaging devices' (2022) 가이던스명 불명확. RTA B.1-B4/C.3-C.4 소스 매핑은 우수"
         },
         "case_defect": null
       }
@@ -98,12 +107,12 @@ Latest report: reports/growth-2026-12-15.json
     "note": "knowledge insights extracted during autonomous study (higher = richer knowledge base)"
   },
   "absence_pattern_signals": {
-    "value": 1,
+    "value": 2,
     "yellow_total": 0,
-    "correction_total": 1,
+    "correction_total": 2,
     "yellow_by_domain": {},
     "correction_by_domain": {
-      "unclassified": 1
+      "unclassified": 2
     },
     "strongest_domain": "unclassified",
     "domains": [
@@ -115,7 +124,14 @@ Latest report: reports/growth-2026-12-15.json
     ],
     "samples": [
       {
-        "session": "kb-eval-feedback-2026-12-14",
+        "session": "kb-eval-feedback-2026-12-15",
+        "domain": "unclassified",
+        "yellow_reason": null,
+        "record_type": "score_given",
+        "type": "score_given"
+      },
+      {
+        "session": "kb-eval-feedback-2026-12-15",
         "domain": "unclassified",
         "yellow_reason": null,
         "record_type": "score_given",
@@ -164,5 +180,5 @@ Bootstrap progress: N/A
 [내부?/infra-ref] scripts/knowledge_fetch.py — internal Gitea repo reference (DR_RnD) ×2 (first at :24)
 [내부?/infra-ref] scripts/meta_extractor.py — NAS mount path ×3 (first at :348)
 [내부?/infra-ref] scripts/nas_indexer_v2.py — NAS mount path ×24 (first at :92)
-scan complete: 0 CONTENT finding(s) across 476 tracked files
+scan complete: 0 CONTENT finding(s) across 479 tracked files
 ```
