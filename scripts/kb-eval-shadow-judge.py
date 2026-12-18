@@ -89,6 +89,9 @@ Do NOT raise objections that contradict these; assertions against them are treat
   reusable aspect via **Annex IX Chapters I and III, or Annex XI Part A**. Annex IX Chapter III is a
   real part of that route (not an administrative-only chapter) — asserting otherwise is a knowledge
   error observed in rounds 12/14.
+- MDR Annex VIII Rule 17 = devices manufactured utilising human/animal TISSUES or CELLS (Class III unless a
+  specific exception) — NOT an X-ray/radiology rule (Rule 10 covers ionising-radiation diagnostics). Do not
+  downgrade an answer for mapping Rule 17 to tissues/cells; that mapping is correct.
 - Korean 의료기기법 제28조 (Medical Device Act Art.28) = legal basis for KGMP / GMP suitability
   assessment. Citing it as a KGMP basis is CORRECT.
 
