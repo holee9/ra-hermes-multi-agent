@@ -1,6 +1,6 @@
 === Daily Monitoring Report ===
-Date: 2026-12-18
-Timestamp: 2026-12-18T08:00:00+09:00
+Date: 2026-12-21
+Timestamp: 2026-12-21T08:00:00+09:00
 
 ## 1. System Status
 =================
@@ -10,11 +10,11 @@ Timestamp: 2026-12-18T08:00:00+09:00
 - [x] PostgreSQL pgvector ready
 - [x] Redis responsive
 - [x] Honcho deriver running
-- [ ] Backup last run FAILED (FAIL 20261218-043000 honcho: pg_restore --list failed) ❌ FAILED
+- [x] Backup last run OK (OK 20261221-043000 daily, 3h ago)
 
 ## 2. Growth Metrics
 =================
-Latest report: reports/growth-2026-12-18.json
+Latest report: reports/growth-2026-12-21.json
 
 ### Current Metrics
 {
@@ -117,12 +117,12 @@ Bootstrap progress: N/A
 
 ## 4. Summary
 =========
-- **PASS**: 9
+- **PASS**: 10
 - **WARN**: 1
-- **FAIL**: 1
+- **FAIL**: 0
 
 ## 5. Status
-🟡 **ATTENTION** - Some issues detected, review required
+🟢 **NORMAL (인프라 점검 범위, 경고 1건)** - 실패 없음. 경고 항목은 위 목록 확인
 
 > **이 점검이 확인하지 않은 것**: 메일 유입과 mail-triage 처리 경로는 검사 대상이 아니다.
 > 위 판정은 인프라 구성요소의 응답 여부이며, **메일이 실제로 처리되고 있다는 증거가 아니다**.
@@ -144,5 +144,5 @@ Bootstrap progress: N/A
 [내부?/infra-ref] scripts/knowledge_fetch.py — internal Gitea repo reference (DR_RnD) ×2 (first at :24)
 [내부?/infra-ref] scripts/meta_extractor.py — NAS mount path ×3 (first at :348)
 [내부?/infra-ref] scripts/nas_indexer_v2.py — NAS mount path ×24 (first at :92)
-scan complete: 0 CONTENT finding(s) across 482 tracked files
+scan complete: 0 CONTENT finding(s) across 485 tracked files
 ```
