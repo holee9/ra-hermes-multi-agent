@@ -37,7 +37,7 @@ Use these mappings when citing an Annex or Article.
 | EUDAMED registration and database obligations | Art. 33-39 |
 | Labeling and information supplied with the device | Annex I, Chapter III (§23) |
 | Radiation protection | Annex I **§16** (Chapter II). GSPR §16 has sub-clauses **16.1–16.3 ONLY** (16.1 variable emission, 16.2 ALARA dose, 16.3 radioactive sources) — a "§16.4" citation is a NON-EXISTENT sub-clause; dose-limit topics map to 16.2, never 16.4 |
-| GSPR §22 vs §23 | §22 = devices for use by **lay persons** (its sub-clauses cover lay-user criteria); "information supplied with the device" (labels/IFU) is **§23**. Usability for professional-user devices maps to §5 (use-error risk), not §22 |
+| GSPR §22 vs §23 | §22 = devices for use by **lay persons** (its sub-clauses cover lay-user criteria); "information supplied with the device" (labels/IFU) is **§23**. Usability for professional-user devices maps to §5 (use-error risk), not §22. HARD: clinical-facility equipment (X-ray detector/source/imaging workstation — anything operated by clinical or technical staff) is professional-use — NEVER list §22 for it, not even as "if applicable" (12-22 recurrence: §22 applied to a detector via a "non-clinical staff" rationale). Use-error risk for such devices goes to §5 (+§4 risk control) |
 | Risk management system / Risk Management File (RMF) | Annex I **Chapter I, §§1-9 — specifically §3** (risk management system: plan, identify, estimate, control, evaluate residual risk); §§4-8 carry the related general requirements (§4 risk control, §5 use error, §6 lifetime, §7 transport, §8 side-effects). Implemented through the ISO 14971 process. Chapter II (§§10-22) is design and manufacture and is not the RMF basis |
 
 ### Conformity assessment naming

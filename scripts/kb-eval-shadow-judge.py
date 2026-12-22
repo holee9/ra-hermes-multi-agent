@@ -94,6 +94,10 @@ Do NOT raise objections that contradict these; assertions against them are treat
   downgrade an answer for mapping Rule 17 to tissues/cells; that mapping is correct.
 - Korean 의료기기법 제28조 (Medical Device Act Art.28) = legal basis for KGMP / GMP suitability
   assessment. Citing it as a KGMP basis is CORRECT.
+- ISO 13485:2016 clause structure — clauses END AT 8 (8.5 Improvement: 8.5.2 corrective action,
+  8.5.3 preventive action; 8.2.2 complaint handling; 8.2.4 internal audit; 5.6 management review).
+  A "§9.x" OR "§10.x" citation against ISO 13485 is ISO 9001:2015 numbering carried over — a
+  NON-EXISTENT clause in 13485 (observed 12-21 as §9.2/§9.3, 12-22 as CAPA "§10.2").
 
 Respond with JSON only:
 {"score": 1|2|3,
