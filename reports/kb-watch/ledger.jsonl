@@ -255,3 +255,7 @@
 {"ts": "2026-12-19T23:00:00.492726+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/주간_갭분석_2026-12-18.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-20T23:00:00.209301+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-20T23:00:00.209301+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-21T23:00:00.231086+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": ".ra-scheduler/STATE_maintenance.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-21T23:00:00.231086+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": "README.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-21T23:00:00.231086+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-21T23:00:00.231086+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}

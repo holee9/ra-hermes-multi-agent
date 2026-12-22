@@ -1,27 +1,27 @@
 === Daily Monitoring Report ===
-Date: 2026-12-21
-Timestamp: 2026-12-21T08:00:00+09:00
+Date: 2026-12-22
+Timestamp: 2026-12-22T08:00:00+09:00
 
 ## 1. System Status
 =================
 - [x] Honcho API healthy
 - [x] Advisory API (:8643) healthy
-- [x] KB watch: 2 files changed, all reflected in pgvector
+- [x] KB watch: 4 files changed, all reflected in pgvector
 - [x] PostgreSQL pgvector ready
 - [x] Redis responsive
 - [x] Honcho deriver running
-- [x] Backup last run OK (OK 20261221-043000 daily, 3h ago)
+- [x] Backup last run OK (OK 20261222-043000 daily, 3h ago)
 
 ## 2. Growth Metrics
 =================
-Latest report: reports/growth-2026-12-21.json
+Latest report: reports/growth-2026-12-22.json
 
 ### Current Metrics
 {
   "correction_rate": {
-    "value": null,
+    "value": 0.0,
     "numerator": 0,
-    "denominator": 0,
+    "denominator": 15,
     "case_defects": {
       "count": 0,
       "corrected": 0,
@@ -31,9 +31,9 @@ Latest report: reports/growth-2026-12-21.json
       "unevaluated_legacy": 0
     },
     "excluding_case_defects": {
-      "value": null,
+      "value": 0.0,
       "numerator": 0,
-      "denominator": 0,
+      "denominator": 15,
       "meaning": "conditional correction rate over cases with no input-defect flag; NOT agent attribution (output defects are not judged here, #147)"
     },
     "samples": [],
@@ -41,9 +41,9 @@ Latest report: reports/growth-2026-12-21.json
     "note": "fraction of human-reviewed decisions where agent was overridden (system-level; excluding_case_defects is a conditional rate, not attribution, #147)"
   },
   "first_pass_match_accuracy": {
-    "value": null,
-    "numerator": 0,
-    "denominator": 0,
+    "value": 1.0,
+    "numerator": 15,
+    "denominator": 15,
     "direction": "up",
     "note": "fraction of WP match decisions confirmed correct by human"
   },
@@ -144,5 +144,5 @@ Bootstrap progress: N/A
 [내부?/infra-ref] scripts/knowledge_fetch.py — internal Gitea repo reference (DR_RnD) ×2 (first at :24)
 [내부?/infra-ref] scripts/meta_extractor.py — NAS mount path ×3 (first at :348)
 [내부?/infra-ref] scripts/nas_indexer_v2.py — NAS mount path ×24 (first at :92)
-scan complete: 0 CONTENT finding(s) across 485 tracked files
+scan complete: 0 CONTENT finding(s) across 488 tracked files
 ```
