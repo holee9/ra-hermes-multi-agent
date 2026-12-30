@@ -272,3 +272,11 @@
 {"ts": "2026-12-26T23:00:00.232556+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/주간_갭분석_2026-12-25.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-27T23:00:00.207502+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
 {"ts": "2026-12-27T23:00:00.207502+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-28T23:00:00.206731+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": ".ra-scheduler/STATE_maintenance.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-28T23:00:00.206731+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": "01_규제지식베이스/국내_MFDS/MFDS_인허가_상세가이드.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-28T23:00:00.206731+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": "01_규제지식베이스/국제표준_IEC_ISO/KGMP_QMSR_ISO13485_비교_통합전략.md", "pgvector_chunks_present": null, "reference_domains": ["standard-editions"]}
+{"ts": "2026-12-28T23:00:00.206731+00:00", "kind": "kb-file-changed", "repo": "holee9/ra-project", "file": "README.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-28T23:00:00.206731+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-28T23:00:00.206731+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-29T23:00:00.205053+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "00_프로젝트관리/문서_매트릭스.md", "pgvector_chunks_present": null, "reference_domains": []}
+{"ts": "2026-12-29T23:00:00.205053+00:00", "kind": "kb-file-changed", "repo": "holee9/MD-process", "file": "13_규제평가_체크리스트/_readiness_report.md", "pgvector_chunks_present": null, "reference_domains": []}
